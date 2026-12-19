@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AGV.Database</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net45</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="nSDwcswgtgSIrW8WyD.93dO8gbvys5FKyQGam" />
+    <EmbeddedResource Include="nSDwcswgtgSIrW8WyD.93dO8gbvys5FKyQGam" LogicalName="nSDwcswgtgSIrW8WyD.93dO8gbvys5FKyQGam" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Data">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Devart.Data" />
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../2.9.19.210625_test_wzx/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Devart.Data.Oracle" />
+    <Reference Include="Devart.Data.MySql" />
+    <Reference Include="Devart.Data.PostgreSql" />
+  </ItemGroup>
+</Project>

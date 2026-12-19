@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root_dir="${AGV_CONTROL_ROOT:-/home/nvidia/agv-control}"
+tools_dir="$root_dir/tools"
+
+usage() {
+  cat <<'EOF'
+Usage:
+  agvctl preflight
+  agvctl capture PC_TX_PORT BOARD_TX_PORT NAME [SECONDS]
+  agvctl prepare CAPTURE_NAME
+  agvctl monitor VEHICLE_PORT
+  agvctl idle VEHICLE_PORT CAPTURE_NAME
+  agvctl control VEHICLE_PORT CAPTURE_NAME VELOCITY STEERING_DEG DURATION
+
+Examples:
+  agvctl capture /dev/serial/by-id/sniffer-a /dev/serial/by-id/sniffer-b idle 30
+  agvctl prepare idle
+  agvctl monitor /dev/serial/by-id/vehicle-rs232
+  agvctl idle /dev/serial/by-id/vehicle-rs232 idle
+  agvctl control /dev/serial/by-id/vehicle-rs232 idle 0 3 1
+EOF
+}
+
+command="${1:-}"
+[[ $# -gt 0 ]] && shift
+case "$command" in
+  preflight)
+    exec "$root_dir/agv-preflight"
+    ;;
+  capture)
+    [[ $# -ge 3 && $# -le 4 ]] || { usage; exit 2; }
+    seconds="${4:-30}"
+    output="$root_dir/captures/$3-$(date +%Y%m%d-%H%M%S)"
+    echo "capture output: $output"
+    exec python3 "$tools_dir/agv_dual_serial_capture.py" \
+      --pc-tx "$1" --board-tx "$2" --output-dir "$output" --seconds "$seconds"
+    ;;
+  prepare)
+    [[ $# -eq 1 ]] || { usage; exit 2; }
+    capture="$(find "$root_dir/captures" -maxdepth 1 -type d -name "$1-*" | sort | tail -n 1)"
+    [[ -n "$capture" ]] || { echo "capture not found: $1" >&2; exit 1; }
+    exec python3 "$tools_dir/agv_prepare_capture.py" "$capture"
+    ;;
+  monitor)
+    [[ $# -eq 1 ]] || { usage; exit 2; }
+    exec python3 "$tools_dir/agv_linux_serial.py" monitor --port "$1"
+    ;;
+  idle|control)
+    mode="$command"
+    if [[ "$mode" == idle ]]; then
+      [[ $# -eq 2 ]] || { usage; exit 2; }
+    else
+      [[ $# -eq 5 ]] || { usage; exit 2; }
+    fi
+    capture="$(find "$root_dir/captures" -maxdepth 1 -type d -name "$2-*" | sort | tail -n 1)"
+    baseline="$capture/baseline.hex"
+    [[ -s "$baseline" ]] || { echo "baseline missing: run agvctl prepare $2" >&2; exit 1; }
+    baseline_text="$(tr -d ' \r\n\t' < "$baseline")"
+    if [[ "$mode" == idle ]]; then
+      exec python3 "$tools_dir/agv_linux_serial.py" replay-idle \
+        --port "$1" --baseline "$baseline_text"
+    fi
+    exec python3 "$tools_dir/agv_linux_serial.py" control \
+      --port "$1" --baseline "$baseline_text" \
+      --velocity "$3" --steering-deg "$4" --duration "$5" \
+      --confirm-motion CONTROL_AGV
+    ;;
+  *)
+    usage
+    exit 2
+    ;;
+esac

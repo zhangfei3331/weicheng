@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AGV.CCMessage</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Commom">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Commom.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf">
+      <HintPath>../../2.9.19.210625_test_wzx/Google.Protobuf.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

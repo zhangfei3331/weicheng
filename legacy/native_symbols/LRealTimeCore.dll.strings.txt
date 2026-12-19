@@ -1,0 +1,446 @@
+!This program cannot be run in DOS mode.
+Rich;'
+.text
+`.rdata
+@.data
+.gfids
+@.rsrc
+@.reloc
+L$ +L$(
+L$ vQ
+VQj6Q
+G,+L$
+)D$(Q
+L$<_^3
+														
+											
+~D$(f
+tv;:t
+t.SQP
+5ineI
+5ntel
+Y__^[
+bad allocation
+bad array new length
+do local takes 
+error code,
+dllmain.cpp
+string too long
+invalid string position
+MiniDumpWriteDump
+./log
+Unknown exception
+bad cast
+Warning
+[%04d-%02d-%02d %02d:%02d:%02d],
+map/set<T> too long
+LRealTimeCore.config
+RealTimeConfig
+,Can not find setting:
+LRealTimeConfig.cpp
+LogSetting
+log_level
+Use default value:
+,Can not find property:
+DebugLog
+value
+Can not read debug_log name!
+algorithm
+Reach_NoGyro
+Reach_Normal
+Pallet_Normal
+Pallet_Hoare
+Pallet_NoGyro
+Pallet_Hoare_NoGyro
+wheelbase
+delay
+wheel
+steering
+shaft_lenth_correction
+up_length
+theta
+down_length
+deque<T> too long
+Sencers.config
+SencerConfigs
+LSensorsConfig.cpp
+Frequency
+IncrementalSteeringCoder
+Magnification
+WheelCoder
+LeftScale
+RightScale
+Gyroscope
+ZeroDrift
+VelocitySencer
+log/encoder_err.txt
+%s %lf %lf %lf %lf %d
+0.0.2
+%s %.1lf %.1lf %.6lf %.1lf %d
+ Right error
+ Left error
+ Can not tell
+list<T> too long
+E:\002_repositories2019\LRealTimeLocal\Release\LRealTimeCore.pdb
+.text$di
+.text$mn
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCL
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$r
+.rdata$sxdata
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata$x
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.data$r
+.gfids$y
+.rsrc$01
+.rsrc$02
+LRealTimeCore.dll
+_DoLocal@68
+_LoadRecord@4
+_ResetLocal@0
+_ResetLocalAll@0
+_SaveRecord@8
+_SetParam@104
+?FirstChildElement@XMLNode@tinyxml2@@QBEPBVXMLElement@2@PBD@Z
+?NextSiblingElement@XMLNode@tinyxml2@@QBEPBVXMLElement@2@PBD@Z
+?QueryIntValue@XMLAttribute@tinyxml2@@QBE?AW4XMLError@2@PAH@Z
+?QueryDoubleValue@XMLAttribute@tinyxml2@@QBE?AW4XMLError@2@PAN@Z
+?FindAttribute@XMLElement@tinyxml2@@QBEPBVXMLAttribute@2@PBD@Z
+?Attribute@XMLElement@tinyxml2@@QBEPBDPBD0@Z
+tinyxml2.dll
+QueryPerformanceFrequency
+QueryPerformanceCounter
+LoadLibraryW
+GetProcAddress
+FreeLibrary
+GetLocalTime
+CreateFileW
+GetCurrentThreadId
+GetCurrentProcessId
+GetCurrentProcess
+CloseHandle
+IsDebuggerPresent
+SetUnhandledExceptionFilter
+KERNEL32.dll
+wsprintfW
+USER32.dll
+?uncaught_exception@std@@YA_NXZ
+?_Xbad_alloc@std@@YAXXZ
+?_Xout_of_range@std@@YAXPBD@Z
+?_BADOFF@std@@3_JB
+?_Throw_C_error@std@@YAXH@Z
+?_Xlength_error@std@@YAXPBD@Z
+_Mtx_lock
+_Mtx_unlock
+?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAE_JPBD_J@Z
+?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAEHD@Z
+?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEXXZ
+?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEXH_N@Z
+??1?$basic_ios@DU?$char_traits@D@std@@@std@@UAE@XZ
+??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAE@XZ
+?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ
+?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ
+?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JXZ
+?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ
+?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPAD_J@Z
+?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPBD_J@Z
+?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEPAV12@PAD_J@Z
+?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ
+?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEXABVlocale@2@@Z
+??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UAE@XZ
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@H@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@J@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@N@Z
+?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV12@XZ
+??0_Lockit@std@@QAE@H@Z
+??1_Lockit@std@@QAE@XZ
+?_Getgloballocale@locale@std@@CAPAV_Locimp@12@XZ
+_Mtx_init_in_situ
+_Mtx_destroy_in_situ
+?cerr@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A
+?_Fiopen@std@@YAPAU_iobuf@@PB_WHH@Z
+?id@?$codecvt@DDU_Mbstatet@@@std@@2V0locale@2@A
+?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SAIPAPBVfacet@locale@2@PBV42@@Z
+??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAE@XZ
+?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QBE?AVlocale@2@XZ
+?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IAEXXZ
+?unshift@?$codecvt@DDU_Mbstatet@@@std@@QBEHAAU_Mbstatet@@PAD1AAPAD@Z
+?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEXH_N@Z
+??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QAE@PAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z
+?in@?$codecvt@DDU_Mbstatet@@@std@@QBEHAAU_Mbstatet@@PBD1AAPBDPAD3AAPAD@Z
+?out@?$codecvt@DDU_Mbstatet@@@std@@QBEHAAU_Mbstatet@@PBD1AAPBDPAD3AAPAD@Z
+?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@PAV32@@Z
+??0?$basic_ios@DU?$char_traits@D@std@@@std@@IAE@XZ
+?always_noconv@codecvt_base@std@@QBE_NXZ
+??Bid@locale@std@@QAEIXZ
+?put@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV12@D@Z
+?widen@?$basic_ios@DU?$char_traits@D@std@@@std@@QBEDD@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@P6AAAV01@AAV01@@Z@Z
+?_Fiopen@std@@YAPAU_iobuf@@PBDHH@Z
+MSVCP140.dll
+memmove
+__std_terminate
+__std_exception_copy
+__std_exception_destroy
+_purecall
+__CxxFrameHandler3
+_CxxThrowException
+memset
+_except_handler4_common
+__std_type_info_destroy_list
+VCRUNTIME140.dll
+_invalid_parameter_noinfo_noreturn
+_mkdir
+__stdio_common_vsprintf_s
+_invalid_parameter_noinfo
+_errno
+fgetc
+fputc
+ungetc
+_time64
+_localtime64_s
+fflush
+setvbuf
+fsetpos
+_fseeki64
+fgetpos
+fwrite
+_unlock_file
+_lock_file
+_get_stream_buffer_pointers
+fclose
+__stdio_common_vsprintf
+__stdio_common_vsscanf
+_localtime64
+_callnewh
+malloc
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_register_onexit_function
+_execute_onexit_table
+_crt_atexit
+_cexit
+_initterm
+_initterm_e
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-filesystem-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-time-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+UnhandledExceptionFilter
+TerminateProcess
+IsProcessorFeaturePresent
+GetSystemTimeAsFileTime
+InitializeSListHead
+memcpy
+_libm_sse2_cos_precise
+_libm_sse2_sin_precise
+_libm_sse2_sqrt_precise
+_except1
+api-ms-win-crt-math-l1-1-0.dll
+.?AVtype_info@@
+.?AVbad_alloc@std@@
+.?AVbad_array_new_length@std@@
+.?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AVios_base@std@@
+.?AVPrintThread@LLogger@lu@@
+.?AV?$_Iosb@H@std@@
+.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+.?AVbad_cast@std@@
+.?AVexception@std@@
+.?AV?$LConfig@VLRealTimeConfig@@@@
+.?AVLRealTimeConfig@@
+.?AV?$LConfig@VLSensorsConfig@@@@
+.?AVLSensorsConfig@@
+.?AVLRealTimeLocal@@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+0"0,0G0f0
+011?1
+132J2X2a2
+3]3z3
+4/444F4_4
+5+5=5B5T5m5.6
+=6=C=W=c=
+>V?\?w?}?
+1$1/1
+3*3F3R3
+3F4X4
+6#7O7
+959r9
+9&:8:
+;E;k;
+;:<F<N<m<t<
+=$=>=u=|=
+=R>r>
+070d0!1L1
+262B2
+3#3)3N3m3
+4-434B4K4
+5*505Q5j5o5u5
+6&656k6
+637A7e7m7|7
+878B8f8x8
+:';0;V;g;
+;E<a<
+=?=G=
+001<1
+1 2&2
+5#5V5d5
+6$8*8@8F8
+9$9*96:E:
+<9<a<
+<6=D=
+3$4c4
+4 5A5S5X5h5x5
+60696V6h6
+<6>C>V>\>f>p>w>
+>f?x?
+040U0Z0f0
+1=1P1U1Z1
+3B3I3m3
+424B4U4c4r4
+4q5B6O6
+6(757
+7[8h8
+:6:S:
+;M;R;^;j;y;
+<+<O<T<`<l<{<
+=9=>=F=V=o=
+>.>3>?>]>g>
+>2?7?C?O?^?|?
+050B0O0Y0r0
+191>1J1V1e1
+2)262
+4@5W5
+6*6e6k6
+7&7,767@7G7Q7[7m7r7x7|7
+768H8d8j8
+9"9'939R9W9_9z9
+:):5:D:\:g:y:
+;!;:;h;m;y;
+<+<D<r<w<
+=)=8=P=U=]=r=
+=#>(>4>@>O>f>{>
+0+020;0A0E0L0R0]0c0k0q0|0
+1 1*1;1Q1W1c1m1w1
+2%2/292C2M2^2t2z2
+3 3*383F3P3^3l3v3
+4%4,434:4B4I4Q4Y4`4h4p4}4
+5#5+535;5G5V5\5a5x5~5
+6$6*6?6V6`6f6k6t6|6
+737?7G7M7i7}7
+898P8[8i8r8}8
+:':A:h:
+:!;';5;=;K;
+<e=l=
+>X?p?{?
+1.2U2q2y2
+2#3u3j4z4
+7W8b8
+8%9A9I9Q9
+9&:<;
+;H<d<o<w<
+<"=s=_>{>
+>)?4?<?
+6001@1L1[1
+2	292
+475p5
+7s9{9
+:<;U;E>
+3 383<3@3D3H3L3P3T3X3\3g6
+7!7+7@7G7P7Y7c7
+8'8.878@8J8_8f8o8x8
+:":):0:=:H:P:Y:a:{:
+;*;=;S;];m;
+<$<v<
+=7=F=P=[=r=
+>@>L>Y>c>n>y>
+>'?-?
+2(2.2K2s2
+4B4}4
+5-5k5
+:f;l;r;x;~;
+<5<F<P<
+=->@>S>_>o>
+>B?O?v?~?
+0C1`1j1x1
+2%30393D3K3k3q3w3}3
+4&464?4\4t4z4
+5/5=5X5c5
+6M6\6c6
+8k8p8
+9!9'9P9X9]9
+: :&:9:H:W:|:
+<)<8<t<
+<+=O=f=n=
+>B>b>
+?	? ?P?]?f?
+0"0r0
+0$1T1b1y1
+1	2K2e2{2
+4s5V6&7:7Q7r7
+42<2@2D2H2L2P2p2t2|2
+2(3,3034383<3@3D3H3L3P3T3X3\3`3d3h3l3p3t3
+5(5,505|7
+7L8P8T8X8\8`8
+9 9$9,;0;8;X;\;l;p;x;
+<,<<<@<D<H<L<P<T<X<`<x<|<
+= =$=(=,=@=D=\=`=x=|=
+>$>(>0>H>L>d>t>x>
+?(?,?D?H?`?p?
+0 0$0<0L0\0l0p0
+1$1<1L1\1`1H5h5t5
+6$646D6P6X6p6x6
+7$747@7H7`7h7
+8,848@8`8h8p8|8
+9(9H9T9t9
+:,:8:X:d:
+:,;<;H;P;
+<$<,<4<<<D<L<T<\<d<l<t<|<
+=,=4=<=T=\=d=l=t=|=
+>$>,>8>\>d>l>t>|>
+?P?`?|?
+0 0(0004080@0T0\0`0h0|0
+0(0@0\0
+181x1
+2@2|2
+3<3h3

@@ -1,0 +1,6 @@
+1.25 -1.25 0.55 -0.55
+[WARN] [1797515281.835170532] [tf_publisher_node]: AGV-01 template: withholding uncalibrated TF
+[INFO] [1797515282.967994987] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+1.25 -1.25 0.55 -0.55
+[INFO] [1797515284.463661068] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+PASS: template withheld, one fixed synthetic MID-360 TF without fork feedback

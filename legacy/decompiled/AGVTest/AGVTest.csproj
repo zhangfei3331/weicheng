@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>AGVTest</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net45</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="bqGulXOUWa2bmxAmeP.IeW4YR0vE06fmH3jL4" />
+    <None Remove="outputcontrol/legacy/storageoutputdevice.baml" />
+    <None Remove="outputcontrol/legacy/reach2outputdevice.baml" />
+    <None Remove="outputcontrol/legacy/lindereachoutputdevice.baml" />
+    <None Remove="ui/resourcedictionarys/zh-cn.baml" />
+    <None Remove="outputcontrol/legacy/counterbalancedoutputdevice.baml" />
+    <None Remove="ui/resourcedictionarys/zh-tc.baml" />
+    <None Remove="outputcontrol/defaultoutputdevice.baml" />
+    <None Remove="outputcontrol/legacy/clampoutputdevice.baml" />
+    <None Remove="outputcontrol/legacy/agv7outputdevice.baml" />
+    <None Remove="outputcontrol/legacy/carryoutputdevice.baml" />
+    <None Remove="ui/resourcedictionarys/en-us.baml" />
+    <None Remove="mainwindow.baml" />
+    <None Remove="outputcontrol/legacy/mr15outputdevice.baml" />
+    <None Remove="outputcontrol/legacy/reachoutputdevice.baml" />
+    <None Remove="app.baml" />
+    <EmbeddedResource Include="bqGulXOUWa2bmxAmeP.IeW4YR0vE06fmH3jL4" LogicalName="bqGulXOUWa2bmxAmeP.IeW4YR0vE06fmH3jL4" />
+    <EmbeddedResource Include="outputcontrol/legacy/storageoutputdevice.baml" LogicalName="outputcontrol/legacy/storageoutputdevice.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/reach2outputdevice.baml" LogicalName="outputcontrol/legacy/reach2outputdevice.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/lindereachoutputdevice.baml" LogicalName="outputcontrol/legacy/lindereachoutputdevice.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/zh-cn.baml" LogicalName="ui/resourcedictionarys/zh-cn.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/counterbalancedoutputdevice.baml" LogicalName="outputcontrol/legacy/counterbalancedoutputdevice.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/zh-tc.baml" LogicalName="ui/resourcedictionarys/zh-tc.baml" />
+    <EmbeddedResource Include="outputcontrol/defaultoutputdevice.baml" LogicalName="outputcontrol/defaultoutputdevice.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/clampoutputdevice.baml" LogicalName="outputcontrol/legacy/clampoutputdevice.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/agv7outputdevice.baml" LogicalName="outputcontrol/legacy/agv7outputdevice.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/carryoutputdevice.baml" LogicalName="outputcontrol/legacy/carryoutputdevice.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/en-us.baml" LogicalName="ui/resourcedictionarys/en-us.baml" />
+    <EmbeddedResource Include="mainwindow.baml" LogicalName="mainwindow.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/mr15outputdevice.baml" LogicalName="outputcontrol/legacy/mr15outputdevice.baml" />
+    <EmbeddedResource Include="outputcontrol/legacy/reachoutputdevice.baml" LogicalName="outputcontrol/legacy/reachoutputdevice.baml" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="AGV.Device">
+      <HintPath>../../clean/AGV.Device.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Commom">
+      <HintPath>../../clean/AGV.Commom.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>../../2.9.19.210625_test_wzx/log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Function">
+      <HintPath>../../clean/AGV.Function.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/WindowsBase.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

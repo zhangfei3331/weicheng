@@ -1,0 +1,189 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>AGV</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net45</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="eYIZ98peeL8o0Yf9do.V7pbTPhdSQWnqd67Nm" />
+    <None Remove="0Pio32kZD50pgjxUvM.tmxdHG87mZJ4wLAD8s" />
+    <None Remove="ui/windows/userwindow.baml" />
+    <None Remove="ui/windows/unlockwindow.baml" />
+    <None Remove="images/adjust.png" />
+    <None Remove="images/manul.png" />
+    <None Remove="images/redstatus.png" />
+    <None Remove="images/halt.png" />
+    <None Remove="images/returnbtn.png" />
+    <None Remove="ui/controls/taskcontrol.baml" />
+    <None Remove="ui/resourcedictionarys/zh-cn.baml" />
+    <None Remove="images/info_diag.jpg" />
+    <None Remove="ui/controls/statuscontrol.baml" />
+    <None Remove="ui/resourcedictionarys/zh-tc.baml" />
+    <None Remove="images/unlock.png" />
+    <None Remove="images/cancel.png" />
+    <None Remove="images/setting.png" />
+    <None Remove="images/warning.png" />
+    <None Remove="images/enter.png" />
+    <None Remove="images/main.jpg" />
+    <None Remove="ui/windows/confirmwindow.baml" />
+    <None Remove="images/top.png" />
+    <None Remove="ui/controls/breakcontrol.baml" />
+    <None Remove="images/pause.png" />
+    <None Remove="images/auto.png" />
+    <None Remove="images/greenstatus.png" />
+    <None Remove="ui/controls/odometercontrol.baml" />
+    <None Remove="ui/controls/logincontrol.baml" />
+    <None Remove="ui/windows/batterydisplaycontrol.baml" />
+    <None Remove="images/left.png" />
+    <None Remove="ui/resourcedictionarys/tabcontroltemplate.baml" />
+    <None Remove="ui/resourcedictionarys/changebuttonstyle.baml" />
+    <None Remove="ui/resourcedictionarys/en-us.baml" />
+    <None Remove="ui/controls/velocitysettingcontrol.baml" />
+    <None Remove="images/warning_diag.jpg" />
+    <None Remove="images/recover.png" />
+    <None Remove="images/sound.png" />
+    <None Remove="images/yellowstatus.png" />
+    <None Remove="images/return.png" />
+    <None Remove="images/complete.png" />
+    <None Remove="images/wifimiddle.png" />
+    <None Remove="images/whitestatus.png" />
+    <None Remove="ui/controls/listboxitemcontrols/stringitemcontrol.baml" />
+    <None Remove="images/ling.png" />
+    <None Remove="ui/controls/listboxitemcontrols/singlebuttonitemcontrol.baml" />
+    <None Remove="images/mute.png" />
+    <None Remove="ui/controls/sensorcontrol.baml" />
+    <None Remove="ui/controls/settingcontrol.baml" />
+    <None Remove="images/pre.png" />
+    <None Remove="images/btn.png" />
+    <None Remove="ui/controls/listboxitemcontrols/editablenumericitemcontrol.baml" />
+    <None Remove="ui/resourcedictionarys/buttonstyle.baml" />
+    <None Remove="ui/controls/listboxitemcontrols/numericitemcontrol.baml" />
+    <None Remove="ui/resourcedictionarys/buttontemplate.baml" />
+    <None Remove="ui/resourcedictionarys/tabitemtemplate.baml" />
+    <None Remove="app.baml" />
+    <None Remove="images/second.jpg" />
+    <EmbeddedResource Include="eYIZ98peeL8o0Yf9do.V7pbTPhdSQWnqd67Nm" LogicalName="eYIZ98peeL8o0Yf9do.V7pbTPhdSQWnqd67Nm" />
+    <EmbeddedResource Include="0Pio32kZD50pgjxUvM.tmxdHG87mZJ4wLAD8s" LogicalName="0Pio32kZD50pgjxUvM.tmxdHG87mZJ4wLAD8s" />
+    <EmbeddedResource Include="ui/windows/userwindow.baml" LogicalName="ui/windows/userwindow.baml" />
+    <EmbeddedResource Include="ui/windows/unlockwindow.baml" LogicalName="ui/windows/unlockwindow.baml" />
+    <EmbeddedResource Include="images/adjust.png" LogicalName="images/adjust.png" />
+    <EmbeddedResource Include="images/manul.png" LogicalName="images/manul.png" />
+    <EmbeddedResource Include="images/redstatus.png" LogicalName="images/redstatus.png" />
+    <EmbeddedResource Include="images/halt.png" LogicalName="images/halt.png" />
+    <EmbeddedResource Include="images/returnbtn.png" LogicalName="images/returnbtn.png" />
+    <EmbeddedResource Include="ui/controls/taskcontrol.baml" LogicalName="ui/controls/taskcontrol.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/zh-cn.baml" LogicalName="ui/resourcedictionarys/zh-cn.baml" />
+    <EmbeddedResource Include="images/info_diag.jpg" LogicalName="images/info_diag.jpg" />
+    <EmbeddedResource Include="ui/controls/statuscontrol.baml" LogicalName="ui/controls/statuscontrol.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/zh-tc.baml" LogicalName="ui/resourcedictionarys/zh-tc.baml" />
+    <EmbeddedResource Include="images/unlock.png" LogicalName="images/unlock.png" />
+    <EmbeddedResource Include="images/cancel.png" LogicalName="images/cancel.png" />
+    <EmbeddedResource Include="images/setting.png" LogicalName="images/setting.png" />
+    <EmbeddedResource Include="images/warning.png" LogicalName="images/warning.png" />
+    <EmbeddedResource Include="images/enter.png" LogicalName="images/enter.png" />
+    <EmbeddedResource Include="images/main.jpg" LogicalName="images/main.jpg" />
+    <EmbeddedResource Include="ui/windows/confirmwindow.baml" LogicalName="ui/windows/confirmwindow.baml" />
+    <EmbeddedResource Include="images/top.png" LogicalName="images/top.png" />
+    <EmbeddedResource Include="ui/controls/breakcontrol.baml" LogicalName="ui/controls/breakcontrol.baml" />
+    <EmbeddedResource Include="images/pause.png" LogicalName="images/pause.png" />
+    <EmbeddedResource Include="images/auto.png" LogicalName="images/auto.png" />
+    <EmbeddedResource Include="images/greenstatus.png" LogicalName="images/greenstatus.png" />
+    <EmbeddedResource Include="ui/controls/odometercontrol.baml" LogicalName="ui/controls/odometercontrol.baml" />
+    <EmbeddedResource Include="ui/controls/logincontrol.baml" LogicalName="ui/controls/logincontrol.baml" />
+    <EmbeddedResource Include="ui/windows/batterydisplaycontrol.baml" LogicalName="ui/windows/batterydisplaycontrol.baml" />
+    <EmbeddedResource Include="images/left.png" LogicalName="images/left.png" />
+    <EmbeddedResource Include="ui/resourcedictionarys/tabcontroltemplate.baml" LogicalName="ui/resourcedictionarys/tabcontroltemplate.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/changebuttonstyle.baml" LogicalName="ui/resourcedictionarys/changebuttonstyle.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/en-us.baml" LogicalName="ui/resourcedictionarys/en-us.baml" />
+    <EmbeddedResource Include="ui/controls/velocitysettingcontrol.baml" LogicalName="ui/controls/velocitysettingcontrol.baml" />
+    <EmbeddedResource Include="images/warning_diag.jpg" LogicalName="images/warning_diag.jpg" />
+    <EmbeddedResource Include="images/recover.png" LogicalName="images/recover.png" />
+    <EmbeddedResource Include="images/sound.png" LogicalName="images/sound.png" />
+    <EmbeddedResource Include="images/yellowstatus.png" LogicalName="images/yellowstatus.png" />
+    <EmbeddedResource Include="images/return.png" LogicalName="images/return.png" />
+    <EmbeddedResource Include="images/complete.png" LogicalName="images/complete.png" />
+    <EmbeddedResource Include="images/wifimiddle.png" LogicalName="images/wifimiddle.png" />
+    <EmbeddedResource Include="images/whitestatus.png" LogicalName="images/whitestatus.png" />
+    <EmbeddedResource Include="ui/controls/listboxitemcontrols/stringitemcontrol.baml" LogicalName="ui/controls/listboxitemcontrols/stringitemcontrol.baml" />
+    <EmbeddedResource Include="images/ling.png" LogicalName="images/ling.png" />
+    <EmbeddedResource Include="ui/controls/listboxitemcontrols/singlebuttonitemcontrol.baml" LogicalName="ui/controls/listboxitemcontrols/singlebuttonitemcontrol.baml" />
+    <EmbeddedResource Include="images/mute.png" LogicalName="images/mute.png" />
+    <EmbeddedResource Include="ui/controls/sensorcontrol.baml" LogicalName="ui/controls/sensorcontrol.baml" />
+    <EmbeddedResource Include="ui/controls/settingcontrol.baml" LogicalName="ui/controls/settingcontrol.baml" />
+    <EmbeddedResource Include="images/pre.png" LogicalName="images/pre.png" />
+    <EmbeddedResource Include="images/btn.png" LogicalName="images/btn.png" />
+    <EmbeddedResource Include="ui/controls/listboxitemcontrols/editablenumericitemcontrol.baml" LogicalName="ui/controls/listboxitemcontrols/editablenumericitemcontrol.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/buttonstyle.baml" LogicalName="ui/resourcedictionarys/buttonstyle.baml" />
+    <EmbeddedResource Include="ui/controls/listboxitemcontrols/numericitemcontrol.baml" LogicalName="ui/controls/listboxitemcontrols/numericitemcontrol.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/buttontemplate.baml" LogicalName="ui/resourcedictionarys/buttontemplate.baml" />
+    <EmbeddedResource Include="ui/resourcedictionarys/tabitemtemplate.baml" LogicalName="ui/resourcedictionarys/tabitemtemplate.baml" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+    <EmbeddedResource Include="images/second.jpg" LogicalName="images/second.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="WindowsBase">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/WindowsBase.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Device">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Device.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Commom">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Commom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>../../2.9.19.210625_test_wzx/log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="AGV.Function">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Function.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../2.9.19.210625_test_wzx/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="CircularGauge">
+      <HintPath>../../2.9.19.210625_test_wzx/CircularGauge.dll</HintPath>
+    </Reference>
+    <Reference Include="AGVMap">
+      <HintPath>../../2.9.19.210625_test_wzx/AGVMap.dll</HintPath>
+    </Reference>
+    <Reference Include="netDxf">
+      <HintPath>../../2.9.19.210625_test_wzx/netDxf.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.PathCorrecter">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.PathCorrecter.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Motion">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Motion.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Communication">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Communication.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.CCMessage">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.CCMessage.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+</Project>

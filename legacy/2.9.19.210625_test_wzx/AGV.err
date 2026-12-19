@@ -1,0 +1,72 @@
+2024-01-22 16:08:07
+Terminating
+索引超出了数组界限。
+   在 bd4BlvindQWVfUWWou8.j9Z8nRiFNo1phi5Zion.qKrVVDyemOG() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepMoveFork.cs:行号 204
+   在 CYtiNeifv4jo2S0tnZN.JXBZs9igd5krv8jS8NP.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepBase.cs:行号 137
+   在 H1Kt8P8TwWCl40REH7c.Y36DioAzxf6nmfZ5s7P.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskBase.cs:行号 204
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.jLEalJ15H7() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 189
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.TryComplete() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 128
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.yoibTEKiig() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 442
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.z9MeIouRIV(Message  ) 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 358
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.m2eeZiQeYp() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 268
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2024-01-22 16:09:11
+Terminating
+索引超出了数组界限。
+   在 bd4BlvindQWVfUWWou8.j9Z8nRiFNo1phi5Zion.qKrVVDyemOG() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepMoveFork.cs:行号 204
+   在 CYtiNeifv4jo2S0tnZN.JXBZs9igd5krv8jS8NP.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepBase.cs:行号 137
+   在 H1Kt8P8TwWCl40REH7c.Y36DioAzxf6nmfZ5s7P.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskBase.cs:行号 204
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.jLEalJ15H7() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 189
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.TryComplete() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 128
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.yoibTEKiig() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 442
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.z9MeIouRIV(Message  ) 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 358
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.m2eeZiQeYp() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 268
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2024-01-22 16:19:48
+Terminating
+索引超出了数组界限。
+   在 bd4BlvindQWVfUWWou8.j9Z8nRiFNo1phi5Zion.qKrVVDyemOG() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepMoveFork.cs:行号 204
+   在 CYtiNeifv4jo2S0tnZN.JXBZs9igd5krv8jS8NP.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepBase.cs:行号 137
+   在 H1Kt8P8TwWCl40REH7c.Y36DioAzxf6nmfZ5s7P.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskBase.cs:行号 204
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.jLEalJ15H7() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 189
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.TryComplete() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 128
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.yoibTEKiig() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 442
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.z9MeIouRIV(Message  ) 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 358
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.m2eeZiQeYp() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 268
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+
+2024-01-22 16:20:50
+Terminating
+索引超出了数组界限。
+   在 bd4BlvindQWVfUWWou8.j9Z8nRiFNo1phi5Zion.qKrVVDyemOG() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepMoveFork.cs:行号 204
+   在 CYtiNeifv4jo2S0tnZN.JXBZs9igd5krv8jS8NP.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskStep\TaskStepBase.cs:行号 137
+   在 H1Kt8P8TwWCl40REH7c.Y36DioAzxf6nmfZ5s7P.s1MVV62bqXN() 位置 E:\002_repositories2019\AGV\AGV\Task\TaskBase.cs:行号 204
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.jLEalJ15H7() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 189
+   在 xnGFqVtNpPpynI79XvY.yX1eKjtt8ChfGUCKF9O.TryComplete() 位置 E:\002_repositories2019\AGV\AGV\RunStatus\AutoStatus.cs:行号 128
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.yoibTEKiig() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 442
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.z9MeIouRIV(Message  ) 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 358
+   在 cg3IpjYyBhjlZUhZWo.tpjFTXWVnIOHp81S5h.m2eeZiQeYp() 位置 E:\002_repositories2019\AGV\AGV\AutomatedGuidedVehicle.cs:行号 268
+   在 System.Threading.ThreadHelper.ThreadStart_Context(Object state)
+   在 System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   在 System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state)
+   在 System.Threading.ThreadHelper.ThreadStart()
+
+

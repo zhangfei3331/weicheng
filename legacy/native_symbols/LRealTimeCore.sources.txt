@@ -1,0 +1,173 @@
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\excpt.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\mmintrin.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\thr\xthrcommon.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\thr\xthreads.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\thr\xtimec.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vadefs.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vcruntime_exception.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vcruntime_new.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vcruntime_typeinfo.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xatomic0.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xlocinfo.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xmmintrin.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xtgmath.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\yvals.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\basetsd.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\guiddef.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\ktmtypes.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\minwindef.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\stralign.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\tvout.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\windef.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\winerror.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\wtypesbase.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\shared\wtypes.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_math.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_memcpy_s.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_memory.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_stdio_config.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wconio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wstdio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wstring.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wtime.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\ctype.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\locale.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\malloc.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\stdio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\stdlib.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\string.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\sys\stat.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\time.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\wchar.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\combaseapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\consoleapi2.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\consoleapi3.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\consoleapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\dbghelp.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\fileapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\heapapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\imm.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\jobapi2.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\libloaderapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\mcx.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\memoryapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\minidumpapiset.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\minwinbase.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\msxml.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\oaidl.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\objidlbase.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\objidl.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\oleauto.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\processthreadsapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\propidlbase.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\propidl.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\sysinfoapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\timezoneapi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\unknwnbase.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\urlmon.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\verrsrc.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winbase.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\wincontypes.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\wingdi.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winioctl.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winnetwk.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winnls.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winnt.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winreg.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winsvc.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\um\winuser.h
+d:\dev\include\tinyxml2.h
+dllmain.cpp
+DumpRecorder.cpp
+e:\002_repositories2019\lrealtimelocal\dllmain.cpp
+e:\002_repositories2019\lrealtimelocal\dumprecorder.cpp
+e:\002_repositories2019\lrealtimelocal\dumprecorder.h
+e:\002_repositories2019\lrealtimelocal\lconfig.h
+e:\002_repositories2019\lrealtimelocal\ldatatype.cpp
+e:\002_repositories2019\lrealtimelocal\ldatatype.h
+e:\002_repositories2019\lrealtimelocal\llogger.cpp
+e:\002_repositories2019\lrealtimelocal\llogger.h
+e:\002_repositories2019\lrealtimelocal\lrealtimeconfig.cpp
+e:\002_repositories2019\lrealtimelocal\lrealtimeconfig.h
+e:\002_repositories2019\lrealtimelocal\lrealtimelocal.cpp
+e:\002_repositories2019\lrealtimelocal\lrealtimelocal.h
+e:\002_repositories2019\lrealtimelocal\lsensorsconfig.cpp
+e:\002_repositories2019\lrealtimelocal\lsensorsconfig.h
+e:\002_repositories2019\lrealtimelocal\lxmldecryptionhelper.cpp
+e:\002_repositories2019\lrealtimelocal\lxmldecryptionhelper.h
+e:\002_repositories2019\lrealtimelocal\stdafx.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_memcpy_s.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_memory.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_startup.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_stdio_config.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_wstdio.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_wstring.h
+f:\dd\externalapis\unifiedcrt\inc\ctype.h
+f:\dd\externalapis\unifiedcrt\inc\malloc.h
+f:\dd\externalapis\unifiedcrt\inc\math.h
+f:\dd\externalapis\unifiedcrt\inc\stdio.h
+f:\dd\externalapis\unifiedcrt\inc\stdlib.h
+f:\dd\externalapis\unifiedcrt\inc\string.h
+f:\dd\externalapis\windows\8.1\sdk\inc\basetsd.h
+f:\dd\externalapis\windows\8.1\sdk\inc\evntprov.h
+f:\dd\externalapis\windows\8.1\sdk\inc\guiddef.h
+f:\dd\externalapis\windows\8.1\sdk\inc\minwindef.h
+f:\dd\externalapis\windows\8.1\sdk\inc\processthreadsapi.h
+f:\dd\externalapis\windows\8.1\sdk\inc\stralign.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winbase.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winerror.h
+f:\dd\externalapis\windows\8.1\sdk\inc\wingdi.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winnt.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winuser.h
+f:\dd\vctools\crt\crtw32\stdcpp\locale0.cpp
+f:\dd\vctools\crt\crtw32\stdcpp\locale0_implib.cpp
+f:\dd\vctools\crt\vcruntime\inc\eh.h
+f:\dd\vctools\crt\vcruntime\inc\i386\mmintrin.h
+f:\dd\vctools\crt\vcruntime\inc\i386\xmmintrin.h
+f:\dd\vctools\crt\vcruntime\inc\internal_shared.h
+f:\dd\vctools\crt\vcruntime\inc\rtcapi.h
+f:\dd\vctools\crt\vcruntime\inc\vadefs.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_exception.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_new.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_startup.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_typeinfo.h
+f:\dd\vctools\crt\vcstartup\inc\vcstartup_internal.h
+f:\dd\vctools\crt\vcstartup\src\defaults\argv_mode.cpp
+f:\dd\vctools\crt\vcstartup\src\defaults\default_local_stdio_options.cpp
+f:\dd\vctools\crt\vcstartup\src\defaults\fltused.cpp
+f:\dd\vctools\crt\vcstartup\src\eh\i386\chandler4gs.c
+f:\dd\vctools\crt\vcstartup\src\eh\i386\secchk.c
+f:\dd\vctools\crt\vcstartup\src\eh\std_type_info_static.cpp
+f:\dd\vctools\crt\vcstartup\src\eh\tncleanup.cpp
+f:\dd\vctools\crt\vcstartup\src\gs\gs_cookie.c
+f:\dd\vctools\crt\vcstartup\src\gs\gs_report.c
+f:\dd\vctools\crt\vcstartup\src\gs\gs_support.c
+f:\dd\vctools\crt\vcstartup\src\heap\delete_scalar.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\delete_scalar_size.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\new_scalar.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\throw_bad_alloc.cpp
+f:\dd\vctools\crt\vcstartup\src\misc\checkcfg.c
+f:\dd\vctools\crt\vcstartup\src\misc\guard_support.c
+f:\dd\vctools\crt\vcstartup\src\misc\i386\cpu_disp.c
+f:\dd\vctools\crt\vcstartup\src\misc\loadcfg.c
+f:\dd\vctools\crt\vcstartup\src\rtc\initsect.cpp
+f:\dd\vctools\crt\vcstartup\src\startup\dll_dllmain.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\dyn_tls_init.c
+f:\dd\vctools\crt\vcstartup\src\utility\initializers.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\ucrt_detection.c
+f:\dd\vctools\crt\vcstartup\src\utility\ucrt_stubs.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\utility.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\utility_desktop.cpp
+f:\dd\vctools\langapi\include\ehdata.h
+f:\dd\vctools\langapi\include\isa_availability.h
+LDataType.cpp
+LLogger.cpp
+LRealTimeConfig.cpp
+LRealTimeLocal.cpp
+LSensorsConfig.cpp
+LXMLDecryptionHelper.cpp
+stdafx.cpp
+tories2019\lrealtimelocal\dumprecorder.h

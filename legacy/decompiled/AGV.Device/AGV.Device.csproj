@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>AGV.Device</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net40</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="jPCxRitsSRigEae7KU.UlM8IAgbe9LYmd4Gin" />
+    <EmbeddedResource Include="jPCxRitsSRigEae7KU.UlM8IAgbe9LYmd4Gin" LogicalName="jPCxRitsSRigEae7KU.UlM8IAgbe9LYmd4Gin" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="SusiCommon">
+      <HintPath>../../2.9.19.210625_test_wzx/SusiCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>../../2.9.19.210625_test_wzx/log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Commom">
+      <HintPath>../../clean/AGV.Commom.dll</HintPath>
+    </Reference>
+    <Reference Include="MvCameraControl.Net">
+      <HintPath>../../2.9.19.210625_test_wzx/MvCameraControl.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Basler.Pylon">
+      <HintPath>../../2.9.19.210625_test_wzx/Basler.Pylon.dll</HintPath>
+    </Reference>
+    <Reference Include="FlyCapture2Managed_v100">
+      <HintPath>../../2.9.19.210625_test_wzx/FlyCapture2Managed_v100.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../2.9.19.210625_test_wzx/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

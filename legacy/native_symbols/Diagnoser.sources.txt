@@ -1,0 +1,128 @@
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\mmintrin.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\thr\xthrcommon.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\thr\xthreads.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\thr\xtimec.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vadefs.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vcruntime_exception.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vcruntime_new.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\vcruntime_typeinfo.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xatomic0.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xlocinfo.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xmmintrin.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\xtgmath.h
+c:\program files (x86)\microsoft visual studio 14.0\vc\include\yvals.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_math.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_memcpy_s.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_memory.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_stdio_config.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wconio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wstdio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wstring.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\corecrt_wtime.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\ctype.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\locale.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\malloc.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\stdio.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\stdlib.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\string.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\sys\stat.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\time.h
+c:\program files (x86)\windows kits\10\include\10.0.18362.0\ucrt\wchar.h
+d:\dev\include\tinyxml2.h
+d:\repositories\diagnoser\diagnoser\include\common\factory.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\diagnoser_factory.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\diagnoser.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\diagnosis_manager.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\diagnosis_structs.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\error_code_generator.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\orientationcalculator.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\orientation_diagnoser.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\steering_diagnoser.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\time_calculator.h
+d:\repositories\diagnoser\diagnoser\include\diagnosis\us_encoder_unwrapper.h
+d:\repositories\diagnoser\diagnoser\src\common\convert.cpp
+d:\repositories\diagnoser\diagnoser\src\diagnosis\diagnoser_factory.cpp
+d:\repositories\diagnoser\diagnoser\src\diagnosis\diagnosis_manager.cpp
+d:\repositories\diagnoser\diagnoser\src\diagnosis\error_code_generator.cpp
+d:\repositories\diagnoser\diagnoser\src\diagnosis\orientation_diagnoser.cpp
+d:\repositories\diagnoser\diagnoser\src\diagnosis\steering_diagnoser.cpp
+d:\repositories\diagnoser\diagnoser\src\main_dll.cpp
+f:\dd\externalapis\unifiedcrt\inc\corecrt.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_memcpy_s.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_memory.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_startup.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_stdio_config.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_wstdio.h
+f:\dd\externalapis\unifiedcrt\inc\corecrt_wstring.h
+f:\dd\externalapis\unifiedcrt\inc\ctype.h
+f:\dd\externalapis\unifiedcrt\inc\malloc.h
+f:\dd\externalapis\unifiedcrt\inc\math.h
+f:\dd\externalapis\unifiedcrt\inc\stdio.h
+f:\dd\externalapis\unifiedcrt\inc\stdlib.h
+f:\dd\externalapis\unifiedcrt\inc\string.h
+f:\dd\externalapis\windows\8.1\sdk\inc\basetsd.h
+f:\dd\externalapis\windows\8.1\sdk\inc\evntprov.h
+f:\dd\externalapis\windows\8.1\sdk\inc\guiddef.h
+f:\dd\externalapis\windows\8.1\sdk\inc\minwindef.h
+f:\dd\externalapis\windows\8.1\sdk\inc\processthreadsapi.h
+f:\dd\externalapis\windows\8.1\sdk\inc\stralign.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winbase.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winerror.h
+f:\dd\externalapis\windows\8.1\sdk\inc\wingdi.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winnt.h
+f:\dd\externalapis\windows\8.1\sdk\inc\winuser.h
+f:\dd\vctools\crt\crtw32\stdcpp\locale0.cpp
+f:\dd\vctools\crt\crtw32\stdcpp\locale0_implib.cpp
+f:\dd\vctools\crt\vcruntime\inc\eh.h
+f:\dd\vctools\crt\vcruntime\inc\i386\mmintrin.h
+f:\dd\vctools\crt\vcruntime\inc\i386\xmmintrin.h
+f:\dd\vctools\crt\vcruntime\inc\internal_shared.h
+f:\dd\vctools\crt\vcruntime\inc\rtcapi.h
+f:\dd\vctools\crt\vcruntime\inc\vadefs.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_exception.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_new.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_startup.h
+f:\dd\vctools\crt\vcruntime\inc\vcruntime_typeinfo.h
+f:\dd\vctools\crt\vcstartup\inc\vcstartup_internal.h
+f:\dd\vctools\crt\vcstartup\src\defaults\argv_mode.cpp
+f:\dd\vctools\crt\vcstartup\src\defaults\default_local_stdio_options.cpp
+f:\dd\vctools\crt\vcstartup\src\defaults\fltused.cpp
+f:\dd\vctools\crt\vcstartup\src\eh\ehvecdtr.cpp
+f:\dd\vctools\crt\vcstartup\src\eh\i386\chandler4gs.c
+f:\dd\vctools\crt\vcstartup\src\eh\i386\secchk.c
+f:\dd\vctools\crt\vcstartup\src\eh\std_type_info_static.cpp
+f:\dd\vctools\crt\vcstartup\src\eh\tncleanup.cpp
+f:\dd\vctools\crt\vcstartup\src\gs\gs_cookie.c
+f:\dd\vctools\crt\vcstartup\src\gs\gs_report.c
+f:\dd\vctools\crt\vcstartup\src\gs\gs_support.c
+f:\dd\vctools\crt\vcstartup\src\heap\delete_array.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\delete_array_size.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\delete_scalar.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\delete_scalar_size.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\new_scalar.cpp
+f:\dd\vctools\crt\vcstartup\src\heap\throw_bad_alloc.cpp
+f:\dd\vctools\crt\vcstartup\src\misc\checkcfg.c
+f:\dd\vctools\crt\vcstartup\src\misc\guard_support.c
+f:\dd\vctools\crt\vcstartup\src\misc\i386\cpu_disp.c
+f:\dd\vctools\crt\vcstartup\src\misc\loadcfg.c
+f:\dd\vctools\crt\vcstartup\src\rtc\initsect.cpp
+f:\dd\vctools\crt\vcstartup\src\startup\dll_dllmain.cpp
+f:\dd\vctools\crt\vcstartup\src\startup\dll_dllmain_stub.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\dyn_tls_init.c
+f:\dd\vctools\crt\vcstartup\src\utility\initializers.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\ucrt_detection.c
+f:\dd\vctools\crt\vcstartup\src\utility\ucrt_stubs.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\utility.cpp
+f:\dd\vctools\crt\vcstartup\src\utility\utility_desktop.cpp
+f:\dd\vctools\langapi\include\ehdata.h
+f:\dd\vctools\langapi\include\isa_availability.h
+ories\diagnoser\diagnoser\include\common\factory.h
+src\common\convert.cpp
+src\diagnosis\diagnoser_factory.cpp
+src\diagnosis\diagnosis_manager.cpp
+src\diagnosis\error_code_generator.cpp
+src\diagnosis\orientation_diagnoser.cpp
+src\diagnosis\steering_diagnoser.cpp
+src\main_dll.cpp

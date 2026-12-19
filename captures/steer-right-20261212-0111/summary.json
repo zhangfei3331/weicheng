@@ -1,0 +1,11 @@
+{
+  "started_unix_time": 1797009075.3703182,
+  "duration": 5.002788352998323,
+  "settings": "115200 8N1 receive-only",
+  "pc_tx_device": "/dev/serial/by-id/usb-1a86_USB_Dual_Serial_5B08021223-if02",
+  "board_tx_device": "/dev/serial/by-id/usb-1a86_USB_Dual_Serial_5B08021223-if00",
+  "byte_counts": {
+    "pc_to_board": 11992,
+    "board_to_pc": 35000
+  }
+}

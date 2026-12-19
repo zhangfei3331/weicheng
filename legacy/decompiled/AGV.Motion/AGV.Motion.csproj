@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AGV.Motion</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="JPmo6VyAjmZyN4sBpS.hqZEYidEe7vF7q54QG" />
+    <EmbeddedResource Include="JPmo6VyAjmZyN4sBpS.hqZEYidEe7vF7q54QG" LogicalName="JPmo6VyAjmZyN4sBpS.hqZEYidEe7vF7q54QG" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="AGV.Commom">
+      <HintPath>../../clean/AGV.Commom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>../../2.9.19.210625_test_wzx/log4net.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,222 @@
+!This program cannot be run in DOS mode.
+iRich
+.text
+`.rdata
+@.data
+.rsrc
+@.reloc
+u"h|v
+t h0Q
+Y__^[
+5ineI
+5ntel
+[empty_any]
+vector<T> too long
+vector<bool> too long
+Unknown exception
+bad allocation
+bad array new length
+.text$di
+.text$mn
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$r
+.rdata$sxdata
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata$x
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.data$r
+.rsrc$01
+.rsrc$02
+ybcTools.dll
+?calcLine@CommonCalculator@@QAEXV?$vector@V?$Point_@N@cv@@V?$allocator@V?$Point_@N@cv@@@std@@@std@@AAN1@Z
+?fitLineRANSAC@CommonCalculator@@QAEXV?$vector@V?$Point_@N@cv@@V?$allocator@V?$Point_@N@cv@@@std@@@std@@AAN111AAV?$vector@_NV?$allocator@_N@std@@@3@@Z
+?gaussianRandom@CommonCalculator@@QAENXZ
+?uniformRandom@CommonCalculator@@QAENXZ
+?fitLine@cv@@YAXABV_InputArray@1@ABV_OutputArray@1@HNNN@Z
+opencv_imgproc345.dll
+?deallocate@String@cv@@AAEXXZ
+opencv_core345.dll
+?uncaught_exception@std@@YA_NXZ
+?_Xlength_error@std@@YAXPBD@Z
+?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAEHD@Z
+?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QAE_JPBD_J@Z
+?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QAEXH_N@Z
+?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEXXZ
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@_N@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@H@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z
+??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@M@Z
+?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV12@XZ
+MSVCP140.dll
+_purecall
+__std_terminate
+_CxxThrowException
+__CxxFrameHandler3
+memmove
+_except_handler4_common
+__std_exception_copy
+__std_exception_destroy
+memset
+__std_type_info_destroy_list
+VCRUNTIME140.dll
+_invalid_parameter_noinfo_noreturn
+srand
+_time64
+_libm_sse2_log_precise
+_libm_sse2_pow_precise
+_libm_sse2_sqrt_precise
+_callnewh
+malloc
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_register_onexit_function
+_execute_onexit_table
+_crt_atexit
+_cexit
+_initterm
+_initterm_e
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-utility-l1-1-0.dll
+api-ms-win-crt-time-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+IsProcessorFeaturePresent
+IsDebuggerPresent
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+KERNEL32.dll
+.?AUbase_any_policy@anyimpl@cvflann@@
+.?AU?$big_any_policy@W4flann_centers_init_t@cvflann@@@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@W4flann_centers_init_t@cvflann@@@anyimpl@cvflann@@
+.?AU?$big_any_policy@W4flann_algorithm_t@cvflann@@@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@W4flann_algorithm_t@cvflann@@@anyimpl@cvflann@@
+.?AU?$big_any_policy@VString@cv@@@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@VString@cv@@@anyimpl@cvflann@@
+.?AU?$small_any_policy@H@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@H@anyimpl@cvflann@@
+.?AU?$small_any_policy@I@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@I@anyimpl@cvflann@@
+.?AU?$small_any_policy@M@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@M@anyimpl@cvflann@@
+.?AU?$small_any_policy@_N@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@_N@anyimpl@cvflann@@
+.?AU?$big_any_policy@Uempty_any@anyimpl@cvflann@@@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@Uempty_any@anyimpl@cvflann@@@anyimpl@cvflann@@
+.?AU?$small_any_policy@PBD@anyimpl@cvflann@@
+.?AU?$typed_base_any_policy@PBD@anyimpl@cvflann@@
+.?AUempty_any@anyimpl@cvflann@@
+.?AVString@cv@@
+.?AW4flann_algorithm_t@cvflann@@
+.?AW4flann_centers_init_t@cvflann@@
+.?AVtype_info@@
+.?AVbad_alloc@std@@
+.?AVexception@std@@
+.?AVbad_array_new_length@std@@
+9}}}9rrr9xxx9xxx9___9OOO9GFG:9790LLL
+QQQxmmmz
+X|||YxxxYyyyYwwwYuuuY{{{YwwwYtttY{{{YvvvY
+oppHrrr;jjj;eee;iii&
+$yyzI]]]
+gggqjjj
+!  6(''
+RSS(oop
+OOO9---
+fhj)-.&
+_ttt_jjj_qqq\
+s~~~[sss]zzz^
+>TTT[=<<
+SRQh433
+oooC433#
+a`al866
+OMYV764
+ttwqkjl
+LGz8KE}
+	GC|3UPj(h~+
+('&fCDO$YTu/TPu
+83F*4/pK84
+wui7E?
+XUaAUS
+200{PPP
+TQ]|1.4
+)PON%@A@
+_LJI`1/-X432
+citc3Gc_TUX`_^aZabf$
+GDEMc^_D{vu1
+6iee%
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+0!010A0Q0a0q0
+3D4a4
+5?5Q5m5
+0-1F1R1
+687f7u738
+9-999P9\9
+:*:0:6:<:L:
+;!<G<V<i<u<
+<g=t=
+=N>}>
+>!?)?X?b?p?
+1A1^1
+2 202V2m2
+4@4I4R4`4i4z4[5{5
+6 6'6.656=6E6M6Y6b6g6m6w6
+7N7W7h7t7
+8 8&8,82888>8D8J8P8V8\8b8h8n8t8z8
+929l9
+9(:R:b:f:r:v:
+1 1$1(1,1\1`1d1h1l1p1t1x1|1
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+4 4<4@4
+5 50545<5T5d5h5x5|5
+6,606H6X6\6`6t6x6
+7$7<7@7X7h7l7p7
+8 8$8(8,848L8P8h8x8|8
+9 9094989<9D9\9`9x9
+:,:0:@:D:L:d:t:x:
+; ;$;(;0;H;$>8>D>L>d>l>
+?$?D?L?X?x?
+0(0H0d0h0p0x0
+0 0H0x0
+0 1p1
+2D2x2
+585H5`5

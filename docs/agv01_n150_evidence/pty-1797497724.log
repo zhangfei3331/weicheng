@@ -1,0 +1,2 @@
+[INFO] [1797497726.239874188] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+PASS: requested monitor, monitor silence, callbacks, fragmentation, CRC, gap, duplicate timeout, reconnect

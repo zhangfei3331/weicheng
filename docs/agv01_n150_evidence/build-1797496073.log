@@ -1,0 +1,402 @@
+/usr/bin/cmake
+/usr/bin/colcon
+/usr/bin/g++
+/usr/bin/pkg-config
+/usr/local/lib/liblivox_lidar_sdk_shared.so: OK
+/usr/local/include/livox_lidar_api.h: OK
+/usr/local/include/livox_lidar_def.h: OK
+cmake	3.22.1-1ubuntu1.22.04.2
+g++	4:11.2.0-1ubuntu1
+libceres-dev	2.0.0+dfsg1-5
+libmodbus-dev:amd64	3.1.6-2
+libopencv-dev	4.5.4+dfsg-9ubuntu4
+libpaho-mqttpp-dev:amd64	1.2.0-2
+libpcl-dev	1.12.1+dfsg-3build1
+libpugixml-dev:amd64	1.12.1-1
+ros-humble-rclcpp	16.0.19-1jammy.20260724.021311
+[build_n150_agv01] Building AGV-01 packages in /ws (workers=1, jobs=2)
+Starting >>> common
+[Processing: common]
+Finished <<< common [40.1s]
+--- stderr: common
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Starting >>> shm_msgs
+--- stderr: shm_msgs
+CMake Warning at CMakeLists.txt:37 (find_package):
+  By not providing "FindOpen3D.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "Open3D", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "Open3D" with any
+  of the following names:
+
+    Open3DConfig.cmake
+    open3d-config.cmake
+
+  Add the installation prefix of "Open3D" to CMAKE_PREFIX_PATH or set
+  "Open3D_DIR" to a directory containing one of the above files.  If "Open3D"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+CMake Warning (dev) at CMakeLists.txt:39 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable PCL_ROOT is set to:
+
+    /usr
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+[Processing: shm_msgs]
+[Processing: shm_msgs]
+Finished <<< shm_msgs [1min 21s]
+Starting >>> rslidar_msg
+--- stderr: rslidar_msg
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Finished <<< rslidar_msg [5.57s]
+Starting >>> rviz_2d_overlay_msgs
+--- stderr: rviz_2d_overlay_msgs
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Finished <<< rviz_2d_overlay_msgs [5.35s]
+Starting >>> chassis
+[Processing: chassis]
+Finished <<< chassis [49.3s]
+--- stderr: chassis
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Starting >>> driver
+--- stderr: driver
+** WARNING ** io features related to pcap will be disabled
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Finished <<< driver [11.7s]
+Starting >>> monitor
+--- stderr: monitor
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---[Processing: monitor]
+[Processing: monitor]
+Finished <<< monitor [1min 13s]
+
+Starting >>> planning
+--- stderr: planning
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+[Processing: planning]
+[Processing: planning]
+[Processing: planning]
+[Processing: planning]
+[Processing: planning]
+[Processing: planning]
+Finished <<< planning [3min 25s]
+Starting >>> simulation
+--- stderr: simulation
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Finished <<< simulation [13.8s]
+Starting >>> star_perception
+[Processing: star_perception]
+[Processing: star_perception]
+[Processing: star_perception]
+[Processing: star_perception]
+[Processing: star_perception]
+Finished <<< star_perception [2min 32s]
+--- stderr: star_perception
+** WARNING ** io features related to pcap will be disabled
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Starting >>> star_slam
+--- stderr: star_slam
+** WARNING ** io features related to pcap will be disabled
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+
+
+In file included from /usr/include/eigen3/Eigen/Core:22,
+                 from /usr/include/eigen3/Eigen/Dense:1,
+                 from /workspace/star/star-core/modules/localization/./include/type_define.h:3,
+                 from /workspace/star/star-core/modules/localization/src/localization/rslidar_decoder.h:15,
+                 from /workspace/star/star-core/modules/localization/src/localization/rslidar_decoder.cpp:1:
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:40:38: warning: attribute ignored in declaration of ‘struct MappingPointType’ [-Wattributes]
+   40 |   #define EIGEN_ALIGN_TO_BOUNDARY(n) alignas(n)
+      |                                      ^~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:153:23: note: in expansion of macro ‘EIGEN_ALIGN_TO_BOUNDARY’
+  153 | #define EIGEN_ALIGN16 EIGEN_ALIGN_TO_BOUNDARY(16)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/star/star-core/modules/localization/./include/type_define.h:50:3: note: in expansion of macro ‘EIGEN_ALIGN16’
+   50 | } EIGEN_ALIGN16;
+      |   ^~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:40:38: note: attribute for ‘struct MappingPointType’ must follow the ‘struct’ keyword
+   40 |   #define EIGEN_ALIGN_TO_BOUNDARY(n) alignas(n)
+      |                                      ^~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:153:23: note: in expansion of macro ‘EIGEN_ALIGN_TO_BOUNDARY’
+  153 | #define EIGEN_ALIGN16 EIGEN_ALIGN_TO_BOUNDARY(16)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/star/star-core/modules/localization/./include/type_define.h:50:3: note: in expansion of macro ‘EIGEN_ALIGN16’
+   50 | } EIGEN_ALIGN16;
+      |   ^~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:40:38: warning: attribute ignored in declaration of ‘struct MatchPoint’ [-Wattributes]
+   40 |   #define EIGEN_ALIGN_TO_BOUNDARY(n) alignas(n)
+      |                                      ^~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:153:23: note: in expansion of macro ‘EIGEN_ALIGN_TO_BOUNDARY’
+  153 | #define EIGEN_ALIGN16 EIGEN_ALIGN_TO_BOUNDARY(16)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/star/star-core/modules/localization/./include/type_define.h:95:3: note: in expansion of macro ‘EIGEN_ALIGN16’
+   95 | } EIGEN_ALIGN16;
+      |   ^~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:40:38: note: attribute for ‘struct MatchPoint’ must follow the ‘struct’ keyword
+   40 |   #define EIGEN_ALIGN_TO_BOUNDARY(n) alignas(n)
+      |                                      ^~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:153:23: note: in expansion of macro ‘EIGEN_ALIGN_TO_BOUNDARY’
+  153 | #define EIGEN_ALIGN16 EIGEN_ALIGN_TO_BOUNDARY(16)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/star/star-core/modules/localization/./include/type_define.h:95:3: note: in expansion of macro ‘EIGEN_ALIGN16’
+   95 | } EIGEN_ALIGN16;
+      |   ^~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:40:38: warning: attribute ignored in declaration of ‘struct PointXYZI’ [-Wattributes]
+   40 |   #define EIGEN_ALIGN_TO_BOUNDARY(n) alignas(n)
+      |                                      ^~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:153:23: note: in expansion of macro ‘EIGEN_ALIGN_TO_BOUNDARY’
+  153 | #define EIGEN_ALIGN16 EIGEN_ALIGN_TO_BOUNDARY(16)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/star/star-core/modules/localization/./include/type_define.h:110:3: note: in expansion of macro ‘EIGEN_ALIGN16’
+  110 | } EIGEN_ALIGN16;
+      |   ^~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:40:38: note: attribute for ‘struct PointXYZI’ must follow the ‘struct’ keyword
+   40 |   #define EIGEN_ALIGN_TO_BOUNDARY(n) alignas(n)
+      |                                      ^~~~~~~
+/usr/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h:153:23: note: in expansion of macro ‘EIGEN_ALIGN_TO_BOUNDARY’
+  153 | #define EIGEN_ALIGN16 EIGEN_ALIGN_TO_BOUNDARY(16)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~
+/workspace/star/star-core/modules/localization/./include/type_define.h:110:3: note: in expansion of macro ‘EIGEN_ALIGN16’
+  110 | } EIGEN_ALIGN16;
+      |   ^~~~~~~~~~~~~
+---
+[Processing: star_slam]
+[Processing: star_slam]
+[Processing: star_slam]
+[Processing: star_slam]
+[Processing: star_slam]
+[Processing: star_slam]
+[Processing: star_slam]
+Finished <<< star_slam [3min 43s]
+Starting >>> hera_bringup
+--- stderr: hera_bringup
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_DISABLE_FIND_PACKAGE_CUDA
+    HERA_ENABLE_FREE_LIDAR
+    HERA_ENABLE_HIPNUC_IMU
+    HERA_ENABLE_LIVOX_OFFICIAL
+    HERA_ENABLE_REALSENSE
+    HERA_ENABLE_RSLIDAR
+    HERA_ENABLE_SICK_TIM
+    HERA_ENABLE_STAR_CAMERA
+    HERA_ENABLE_STAR_LIVOX
+    HERA_ENABLE_STAR_TOF
+    HERA_ENABLE_YDLIDAR
+    HERA_INSTALL_LEGACY_SIMULATION_ASSETS
+    HERA_SLAM_ENABLE_CUDA
+
+
+---
+Finished <<< hera_bringup [0.72s]
+
+Summary: 12 packages finished [14min 19s]
+  12 packages had stderr output: chassis common driver hera_bringup monitor planning rslidar_msg rviz_2d_overlay_msgs shm_msgs simulation star_perception star_slam
+
+real	14m19.710s
+user	22m31.749s
+sys	1m50.096s
+PASS: hera-agv01.launch.py incremental stage topology verified.
+OK /ws/install/star_perception/lib/star_perception/tf_publisher_node
+OK /ws/install/star_perception/lib/star_perception/lidar_perception_node
+OK /ws/install/star_perception/lib/star_perception/sick_pallet_detect_node
+OK /ws/install/chassis/lib/chassis/chassis_node
+OK /ws/install/driver/lib/star_livox_driver/star_livox_driver_node
+OK /ws/install/driver/lib/sick_tim_driver/sick_tim_driver_node
+OK /ws/install/star_slam/lib/star_slam/lidar_localization_node
+OK /ws/install/star_slam/lib/star_slam/global_map_pub_node
+OK /ws/install/planning/lib/planning/planning_node
+OK /ws/install/monitor/lib/monitor/monitor_node
+OK /ws/install/monitor/lib/mqtt_client/mqtt_client

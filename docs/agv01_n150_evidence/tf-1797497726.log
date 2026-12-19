@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/star/star-core/tools/ci/check_agv01_tf.py", line 75, in <module>
+    main()
+  File "/workspace/star/star-core/tools/ci/check_agv01_tf.py", line 24, in main
+    shutil.copytree(template, root, dirs_exist_ok=True)
+  File "/usr/lib/python3.10/shutil.py", line 559, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+  File "/usr/lib/python3.10/shutil.py", line 513, in _copytree
+    raise Error(errors)
+shutil.Error: [(PosixPath('/workspace/star/star-core/modules/hera_bringup/runtime/agv01'), PosixPath('/star'), '[Errno 1] Operation not permitted')]

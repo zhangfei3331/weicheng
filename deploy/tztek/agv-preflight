@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root_dir="${AGV_CONTROL_ROOT:-/home/nvidia/agv-control}"
+
+echo "AGV control preflight"
+echo "host: $(hostname)"
+echo "user: $(id)"
+echo "python: $(python3 --version 2>&1)"
+
+if id -nG | tr ' ' '\n' | grep -qx dialout; then
+  echo "dialout: OK"
+else
+  echo "dialout: MISSING (log out and back in after group change)"
+fi
+
+echo
+echo "Stable serial devices:"
+if [[ -d /dev/serial/by-id ]]; then
+  find /dev/serial/by-id -maxdepth 1 -type l -printf '%f -> %l\n' | sort
+else
+  echo "none"
+fi
+
+echo
+echo "Vehicle candidates (LONGSUNG modem excluded):"
+candidate_count=0
+if [[ -d /dev/serial/by-id ]]; then
+  while IFS= read -r path; do
+    name="$(basename "$path")"
+    if [[ "$name" == *LONGSUNG* || "$name" == *Modem* ]]; then
+      continue
+    fi
+    printf '%s -> %s\n' "$path" "$(readlink -f "$path")"
+    candidate_count=$((candidate_count + 1))
+  done < <(find /dev/serial/by-id -maxdepth 1 -type l | sort)
+fi
+if [[ $candidate_count -eq 0 ]]; then
+  echo "none; connect the isolated USB-RS232 adapter"
+fi
+
+echo
+echo "Installed tools:"
+for tool in agv_serial_protocol.py agv_linux_serial.py agv_dual_serial_capture.py agv_prepare_capture.py; do
+  if [[ -f "$root_dir/tools/$tool" ]]; then
+    echo "OK $root_dir/tools/$tool"
+  else
+    echo "MISSING $root_dir/tools/$tool"
+  fi
+done
+
+echo
+echo "CAN interfaces (not used by the retained-mainboard plan):"
+ip -brief link show type can 2>/dev/null || true

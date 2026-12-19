@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>AGVMap</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net45</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="1fdylN9D17sMgnWIM1.LFAh7ukm4ZyGwvxFnF" />
+    <None Remove="window/robotshape.baml" />
+    <None Remove="window/changenodecoordwindow.baml" />
+    <None Remove="window/propertyupdatewindow.baml" />
+    <None Remove="window/pageloader.gif" />
+    <None Remove="window/parkupdatewindow.baml" />
+    <None Remove="window/loading.baml" />
+    <None Remove="window/textupdatewindow.baml" />
+    <None Remove="window/polygonbaseupdatewindow.baml" />
+    <None Remove="window/addagvmodellaserregion.baml" />
+    <None Remove="window/patharcupdatewindow.baml" />
+    <None Remove="window/singleinputwindow.baml" />
+    <None Remove="window/pathpointupdatewindow.baml" />
+    <EmbeddedResource Include="1fdylN9D17sMgnWIM1.LFAh7ukm4ZyGwvxFnF" LogicalName="1fdylN9D17sMgnWIM1.LFAh7ukm4ZyGwvxFnF" />
+    <EmbeddedResource Include="window/robotshape.baml" LogicalName="window/robotshape.baml" />
+    <EmbeddedResource Include="window/changenodecoordwindow.baml" LogicalName="window/changenodecoordwindow.baml" />
+    <EmbeddedResource Include="window/propertyupdatewindow.baml" LogicalName="window/propertyupdatewindow.baml" />
+    <EmbeddedResource Include="window/pageloader.gif" LogicalName="window/pageloader.gif" />
+    <EmbeddedResource Include="window/parkupdatewindow.baml" LogicalName="window/parkupdatewindow.baml" />
+    <EmbeddedResource Include="window/loading.baml" LogicalName="window/loading.baml" />
+    <EmbeddedResource Include="window/textupdatewindow.baml" LogicalName="window/textupdatewindow.baml" />
+    <EmbeddedResource Include="window/polygonbaseupdatewindow.baml" LogicalName="window/polygonbaseupdatewindow.baml" />
+    <EmbeddedResource Include="window/addagvmodellaserregion.baml" LogicalName="window/addagvmodellaserregion.baml" />
+    <EmbeddedResource Include="window/patharcupdatewindow.baml" LogicalName="window/patharcupdatewindow.baml" />
+    <EmbeddedResource Include="window/singleinputwindow.baml" LogicalName="window/singleinputwindow.baml" />
+    <EmbeddedResource Include="window/pathpointupdatewindow.baml" LogicalName="window/pathpointupdatewindow.baml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../2.9.19.210625_test_wzx/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="WindowsBase">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/WindowsBase.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="HelixToolkit.Wpf.SharpDX">
+      <HintPath>../../2.9.19.210625_test_wzx/HelixToolkit.Wpf.SharpDX.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Commom">
+      <HintPath>../../clean/AGV.Commom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>../../../.tools/dotnet/shared/Microsoft.NETCore.App/8.0.34/System.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="QuickGraph" />
+    <Reference Include="netDxf">
+      <HintPath>../../2.9.19.210625_test_wzx/netDxf.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpDX.Mathematics">
+      <HintPath>../../2.9.19.210625_test_wzx/SharpDX.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="AGV.Server">
+      <HintPath>../../2.9.19.210625_test_wzx/AGV.Server.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
